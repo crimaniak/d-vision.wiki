@@ -4,7 +4,7 @@ Predefined constants are often used in various formats: sql, json, xml, yaml, et
 Proposed solution: templates named after format checked which do this checks at compile time. Let's call it _format prefix_. For example:
 
 Examples:
-```
+```D
 auto conn = new Connection("host="~DB_HOST~";user="~DB_USER~";pwd="~DB_PASS~";db=myappsdb");
 scope(exit) conn.close();
 conn.query("SELECT * FROM users WHERE email=?", email, ...);
@@ -13,7 +13,7 @@ return `{"result:":0, "message":"No errors"}`;
 Syntax error in query like 'SEELECT ...' will be detected in runtime.
 
 Now with format prefixes:
-```
+```D
 auto conn = new Connection(connectionString!("host="~DB_HOST~";user="~DB_USER~";pwd="~DB_PASS~";db=myappsdb"));
 scope(exit) conn.close();
 conn.query(sql!"SELECT * FROM users WHERE email=?", email, ...);
@@ -28,7 +28,7 @@ More of this. If we approve a standard interface for use by tools we can have pa
 Proposed library namespace: std.literal.*
 
 Examples:
-```
+```D
 import std.literal.json;
 import std.literal.diet;
 import std.literal.yaml;
