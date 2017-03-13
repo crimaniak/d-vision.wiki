@@ -1,4 +1,5 @@
 Problem to solve: checking string constants for the required format.
+
 Predefined constants are often used in various formats: sql, json, xml, yaml, etc., etc. It will be good to detect mistakes in it at compile time.
 Proposed solution: templates named after format checked which do this checks at compile time. Let's call it _format prefix_. For example:
 
@@ -25,6 +26,7 @@ More of this. If we approve a standard interface for use by tools we can have pa
 [Pegged](https://github.com/PhilippeSigaud/Pegged) can be used for this.
 
 Proposed library namespace: std.literal.*
+
 Examples:
 ```
 import std.literal.json;
