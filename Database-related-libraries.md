@@ -12,6 +12,8 @@
 * [speedment](https://github.com/speedment/speedment)
 * [sql2o](http://www.sql2o.org/)
 
+### .NET
+* [LINQ](https://msdn.microsoft.com/en-us/library/bb308959.aspx)
 
 ## Prerequisites
 * event loop
