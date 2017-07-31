@@ -14,6 +14,7 @@
 
 ### .NET
 * [LINQ](https://msdn.microsoft.com/en-us/library/bb308959.aspx)
+* [Rezoom.SQL](https://github.com/rspeele/Rezoom.SQL)
 
 ## Prerequisites
 * event loop
