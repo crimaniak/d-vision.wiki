@@ -44,4 +44,11 @@ SelectQuery withUserInfo(SelectQuery query, int userId)
 
 ### Abstract data schema library
 
-under construction
+Some standards
+
+* [json-schema](http://json-schema.org/)
+* [GraphQL](http://graphql.org/)
+* [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language)
+* [YANG](https://tools.ietf.org/html/rfc7950)
+* [ASN.1](http://www.itu.int/en/ITU-T/asn1/Pages/introduction.aspx)
+* [CSDL](http://www.odata.org/documentation/odata-version-3-0/common-schema-definition-language-csdl/)
