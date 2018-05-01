@@ -50,5 +50,5 @@ Some standards
 * [GraphQL](http://graphql.org/)
 * [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language)
 * [YANG](https://tools.ietf.org/html/rfc7950)
-* [ASN.1](http://www.itu.int/en/ITU-T/asn1/Pages/introduction.aspx)
+* [ASN.1](http://www.itu.int/en/ITU-T/asn1/Pages/introduction.aspx) (see [good summary](https://github.com/JonathanWilbur/asn1-d/blob/master/documentation/asn1.md#in-summary) about this protocol)
 * [CSDL](http://www.odata.org/documentation/odata-version-3-0/common-schema-definition-language-csdl/)
